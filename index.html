@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OW工房 | Creative Workshop Studio</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #0b0f1a;
+  color: #e5e7eb;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 10%;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(8px);
+  position: fixed;
+  width: 100%;
+}
+
+nav h1 {
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: #9ca3af;
+  text-decoration: none;
+  margin-left: 30px;
+  font-size: 14px;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 10%;
+  background: linear-gradient(120deg,#0b0f1a,#111827);
+}
+
+.hero h2 {
+  font-size: 64px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #9ca3af;
+  max-width: 600px;
+}
+
+.button {
+  margin-top: 30px;
+  display: inline-block;
+  padding: 14px 28px;
+  background: #3b82f6;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.section {
+  padding: 120px 10%;
+}
+
+.section h3 {
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 40px;
+}
+
+.card {
+  background: #111827;
+  padding: 30px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  background: #1f2937;
+}
+
+footer {
+  padding: 40px 10%;
+  border-top: 1px solid #1f2937;
+  font-size: 14px;
+  color: #6b7280;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>OW工房</h1>
+  <div>
+    <a href="#about">ABOUT</a>
+    <a href="#works">WORKS</a>
+    <a href="#vision">VISION</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h2>Designing Competitive Experiences.</h2>
+  <p>
+    OW工房は、Overwatchカスタムゲームの企画・設計・開発を行う
+    クリエイティブスタジオです。
+  </p>
+  <a href="#works" class="button">View Projects</a>
+</section>
+
+<section id="about" class="section">
+  <h3>About Us</h3>
+  <div class="grid">
+    <div class="card">
+      <h4>Concept</h4>
+      <p>遊ぶ側から創る側へ。競技性とエンタメ性を融合させたカスタム設計。</p>
+    </div>
+    <div class="card">
+      <h4>Development</h4>
+      <p>Workshopロジック構築・バランス設計・テスト運用。</p>
+    </div>
+    <div class="card">
+      <h4>Branding</h4>
+      <p>日本発のカスタムクリエイター集団としてブランド展開。</p>
+    </div>
+  </div>
+</section>
+
+<section id="works" class="section">
+  <h3>Projects</h3>
+  <div class="grid">
+    <div class="card">
+      <h4>ウーヤン野球</h4>
+      <p>1v1ピッチャー vs バッター形式の新競技モード。</p>
+    </div>
+    <div class="card">
+      <h4>Next Project</h4>
+      <p>現在開発中の次世代モード。</p>
+    </div>
+  </div>
+</section>
+
+<section id="vision" class="section">
+  <h3>Vision</h3>
+  <p style="max-width:700px;color:#9ca3af;">
+    OW工房は、カスタム制作を一過性の遊びで終わらせない。
+    競技・配信・コミュニティを繋ぐ「体験設計」を行う。
+  </p>
+</section>
+
+<footer>
+  © 2026 OW工房 - Creative Workshop Studio
+</footer>
+
+</body>
+</html>
