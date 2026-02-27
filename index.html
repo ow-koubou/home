@@ -101,6 +101,34 @@ footer {
   font-size: 14px;
   color: #6b7280;
 }
+
+.code-box {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b0f1a;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-family: monospace;
+  font-size: 14px;
+  border: 1px solid #1f2937;
+}
+
+.code-box button {
+  background: #3b82f6;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.code-box button:disabled {
+  background: #374151;
+  cursor: not-allowed;
+}
 </style>
 </head>
 
@@ -176,6 +204,14 @@ footer {
     競技・配信・コミュニティを繋ぐ「体験設計」を行う。
   </p>
 </section>
+
+<script>
+ function copyCode(id) {
+   const text = document.getElementById(id).innerText;
+   navigator.clipboard.writeText(text);
+   alert("Code copied: " + text);
+ }
+</script>
 
 <footer>
   © 2026 OW工房 - Creative Workshop Studio
